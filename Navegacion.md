@@ -1,4 +1,4 @@
-﻿# Navegación y accesibilidad
+# Navegación y accesibilidad
 
 ## Volver a la ficha de un empleado
 
@@ -13,7 +13,7 @@ Abre **Empleados**, selecciona **Ver ficha** y entra en **Editar empleado**, **V
 
 ```mermaid
 flowchart LR
-  A[Empleados] --> B[Ficha de Daniela]
+  A[Empleados] --> B[Ficha del empleado]
   B --> C[Editar empleado]
   B --> D[Ver contexto]
   B --> E[Tarea]
